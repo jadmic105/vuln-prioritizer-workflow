@@ -1,0 +1,8 @@
+{"data":[
+ {"cve":"CVE-2023-34362","epss":"0.94","percentile":"0.999"},
+ {"cve":"CVE-2024-3400","epss":"0.96","percentile":"0.999"},
+ {"cve":"CVE-2025-11111","epss":"0.004","percentile":"0.40"},
+ {"cve":"CVE-2025-22222","epss":"0.27","percentile":"0.97"},
+ {"cve":"CVE-2024-33333","epss":"0.001","percentile":"0.10"},
+ {"cve":"CVE-2025-44444","epss":"0.02","percentile":"0.80"}
+]}

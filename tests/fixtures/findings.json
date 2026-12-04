@@ -1,0 +1,8 @@
+[
+ {"id":"Q-1001","cve":"CVE-2023-34362","cvss":9.8,"asset":"sftp-prod-01","exposure":"internet","criticality":"critical","first_detected":"2026-11-28"},
+ {"id":"Q-1002","cve":"CVE-2024-3400","cvss":10.0,"asset":"fw-edge-02","exposure":"dmz","criticality":"high","first_detected":"2026-12-01"},
+ {"id":"Q-1003","cve":"CVE-2025-11111","cvss":9.1,"asset":"hr-app-int","exposure":"internal","criticality":"medium","first_detected":"2026-12-02"},
+ {"id":"Q-1004","cve":"CVE-2025-22222","cvss":6.5,"asset":"web-mkt-01","exposure":"internet","criticality":"medium","first_detected":"2026-12-02"},
+ {"id":"Q-1005","cve":"CVE-2024-33333","qualys_severity":3,"asset":"lab-vm-07","exposure":"isolated","criticality":"low","first_detected":"2026-10-01"},
+ {"id":"Q-1006","cve":"CVE-2025-44444","cvss":7.5,"asset":"db-orders","exposure":"internal","criticality":"critical","first_detected":"2026-12-03"}
+]
